@@ -1,0 +1,137 @@
+/* CSS Document */
+
+.menu:link, .menu:visited{
+		background-color: #F2CEEF;
+		color: black;
+		border: 2px solid purple;
+		padding: 10px 20px;
+		text-align: center;
+		text-decoration: none;
+		display: inline-block;
+	}
+	
+.menu:hover, .menu:active{
+	background-color: purple;
+	color: white;
+}
+
+.page-border{
+	margin:20px;
+}
+
+.menu.current{
+	background-color: purple; 
+	color: white;
+}
+
+.navBar{
+	background-color:#F2CEEF;
+	padding: 0px;
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+	margin: 0px;
+	/*bgcolor="#F2CEEF" align="center" padding="10">*/
+}
+
+table{
+	width: 100%;
+	border-collapse: collapse;
+	border-spacing: 0px; 
+}
+
+body{
+	margin:0;
+	padding: 0;
+}
+
+.pageHeader{
+	background-color: #CAEDFB;
+	width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+	border-spacing: 0px;
+	text-align: center;
+	/*cellspacing="0" cellpadding="0"*/
+}
+
+.sectionHeader h2{
+	margin: 0px;
+	padding: 10px;
+	
+}
+
+.sectionHeader{
+	background-color:#F3DDF3;
+	width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+	
+}
+
+.sectionText{
+	background-color: #F2F2F2;
+	width: 100%;
+	border-spacing: 0px;
+	padding: 0px;
+}
+
+.sectionText p{
+	margin: 0px;
+}
+
+.schoolSection{
+	/*background-color: #EDE3EA; */
+	text-align: center;
+}
+
+.schoolSection p{
+	margin: 0px;
+}
+
+.schoolTable table{
+	background-color: white;
+	width:100%;
+	border-color: black;
+	border: 2px solid #000000;
+	text-align: center;
+}
+
+.schoolTable td, th{
+	border-color: black;
+	border: 3px solid #000000;
+}
+
+
+.schoolTable .schoolCells{
+	background-color: #EDE3EA;
+	text-align: center;
+}
+
+.schoolTable .tableHeader{
+	background-color: #CAEDFB;
+	width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+	border-spacing: 0px;
+	text-align: center;
+}
+
+.workSectionText tr{
+	background-color: #F2F2F2;
+}
+
+.workSectionText{
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 0px;
+  background-color: #F2F2F2;
+  
+}
+
+.hide{
+	display: none;
+}
+
+.
+
